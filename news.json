@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-05T23:15:15.947Z",
+  "lastUpdated": "2026-12-06T03:58:25.513Z",
   "items": [
+    {
+      "lang": "ar",
+      "source": "BBC عربي",
+      "title": "سلام يتمسك بقرار حظر أنشطة حزب الله وسط تصاعد المواجهات بين مناصري الحزب والقوى الأمنية في بيروت",
+      "summary": "قال رئيس الوزراء اللبناني نواف سلام إنّ قرار حظر أنشطة حزب الله \"حظي بتأييد أكثرية دستورية في الحكومة\"، وتعهّد أمين عام حزب الله نعيم قاسم باستمرار…",
+      "url": "https://www.bbc.com/arabic/articles/cqrkg8j4rpnvo",
+      "publishedAt": "2026-12-06T02:59:33.000Z"
+    },
     {
       "lang": "ar",
       "source": "النهار",
@@ -58,12 +66,20 @@
       "publishedAt": "2026-12-05T19:17:00.000Z"
     },
     {
-      "lang": "ar",
-      "source": "LBCI",
-      "title": "\"كل التضامن مع مخزومي\"... سامي الجميل: ترهيب نائب منتخب والتجمّع أمام منزله هو اعتداء مرفوض على الحريات",
-      "summary": "كتب رئيس حزب الكتائب اللبنانية النائب سامي الجميل عبر حسابه على منصة \"إكس\": \"إن...",
-      "url": "https://www.lbcgroup.tv/news/lebanon/971263/title/ar",
-      "publishedAt": "2026-12-05T19:14:28.000Z"
+      "lang": "en",
+      "source": "Al Jazeera",
+      "title": "Grenade injures Lebanese security forces during Hezbollah protests",
+      "summary": "More than 80 Lebanese soldiers and security personnel have been injured in clashes in pro-Hezbollah protests.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226",
+      "publishedAt": "2026-12-06T02:19:56.000Z"
+    },
+    {
+      "lang": "en",
+      "source": "Al Jazeera",
+      "title": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
+      "summary": "Hezbollah says its supporters will continue protests against decision to send a weapons case to country's highest court.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut",
+      "publishedAt": "2026-12-06T00:00:00.000Z"
     },
     {
       "lang": "en",
