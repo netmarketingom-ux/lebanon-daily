@@ -1,61 +1,77 @@
 {
-  "lastUpdated": "2026-12-18T18:06:35.552Z",
+  "lastUpdated": "2026-12-18T21:57:25.335Z",
   "items": [
+    {
+      "lang": "ar",
+      "source": "النهار",
+      "title": "رجّي يرحّب بالقرار 2844: نعمل لاستصدار قرار دولي جديد بشأن لبنان بحلول نهاية آذار",
+      "summary": "رحّب وزير الخارجية والمغتربين اللبناني يوسف رجّي بصدور قرار مجلس الأمن الدولي الرقم 2844 بشأن لبنان، معلناً مواصلة الجهود الديبلوماسية لاستصدار قرار…",
+      "url": "https://www.annahar.com/lebanon/376545/%D8%B1%D8%AC%D9%8A-%D9%8A%D8%B1%D8%AD%D8%A8-%D8%A8%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%B1-2844-%D9%86%D8%B9%D9%85%D9%84-%D9%84%D8%A7%D8%B3%D8%AA%D8%B5%D8%AF%D8%A7%D8%B1-%D9%82%D8%B1%D8%A7%D8%B1-%D8%AF%D9%88%D9%84%D9%8A-%D8%AC%D8%AF%D9%8A%D8%AF-%D8%A8%D8%B4%D8%A3%D9%86-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%A8%D8%AD%D9%84%D9%88%D9%84-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%B0%D8%A7%D8%B1",
+      "publishedAt": "2026-12-18T21:11:00.000Z"
+    },
+    {
+      "lang": "ar",
+      "source": "النهار",
+      "title": "استقرار الطقس في لبنان وارتفاع تدريجي بدرجات الحرارة",
+      "summary": "منطقة من الضغط الجوي المرتفع تسيطر على لبنان والحوض الشرقي للمتوسط تؤدي الى طقس مستقر مع ارتفاع تدريجي بدرجات بدرجات الحرارة وانخفاض في نسبة الرطوبة…",
+      "url": "https://www.annahar.com/lebanon/society/376528/%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%B7%D9%82%D8%B3-%D9%81%D9%8A-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D9%88%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%AA%D8%AF%D8%B1%D9%8A%D8%AC%D9%8A-%D8%A8%D8%AF%D8%B1%D8%AC%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D8%B1%D8%A9",
+      "publishedAt": "2026-12-18T19:49:00.000Z"
+    },
+    {
+      "lang": "ar",
+      "source": "BBC عربي",
+      "title": "بعلبكي في بلا قيود: الأوركسترا الوطنية اللبنانية لديها جمهور",
+      "summary": "أشار لبنان بعلبكي قائد الأوركسترا اللبناني إلى أنّ المشهد الثقافي والفني في لبنان لم يعد كما كان في السابق، في ظل التغيرات الكبيرة التي طرأت على طبيعة…",
+      "url": "https://www.bbc.com/arabic/watch/cr15e59xxjjxo",
+      "publishedAt": "2026-12-18T19:46:49.000Z"
+    },
+    {
+      "lang": "ar",
+      "source": "النهار",
+      "title": "ماكرون يرحّب بالقرار 2844: فرنسا ستبقى إلى جانب لبنان دفاعاً عن سيادته",
+      "summary": "رحّب الرئيس الفرنسي إيمانويل ماكرون، مساء الجمعة، باعتماد مجلس الأمن الدولي القرار الرقم 2844 بمبادرة من فرنسا، مؤكداً التزام بلاده الدفاع عن سيادة…",
+      "url": "https://www.annahar.com/lebanon/376529/%D9%85%D8%A7%D9%83%D8%B1%D9%88%D9%86-%D9%8A%D8%B1%D8%AD%D8%A8-%D8%A8%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%B1-2844-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D8%B3%D8%AA%D8%A8%D9%82%D9%89-%D8%A5%D9%84%D9%89-%D8%AC%D8%A7%D9%86%D8%A8-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%AF%D9%81%D8%A7%D8%B9%D8%A7-%D8%B9%D9%86-%D8%B3%D9%8A%D8%A7%D8%AF%D8%AA%D9%87",
+      "publishedAt": "2026-12-18T19:46:00.000Z"
+    },
+    {
+      "lang": "ar",
+      "source": "النهار",
+      "title": "التصعيد الناري ضدّ السرايا ينذر بالأخطر الأحد",
+      "summary": "حذّرت أوساط معنيّة في قوى مناهضة لـحزب الله من معطيات تتجمّع تباعاً وتنذر بأنّ الحزب ينزلق بتهوّر خطير نحو افتعال اضطرابات أمنيّة تشكّل ذروة تحرّكاته…",
+      "url": "https://www.annahar.com/lebanon/376523/%D8%A7%D9%84%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%86%D8%A7%D8%B1%D9%8A-%D8%B6%D8%AF-%D8%A7%D9%84%D8%B3%D8%B1%D8%A7%D9%8A%D8%A7-%D9%8A%D9%86%D8%B0%D8%B1-%D8%A8%D8%A7%D9%84%D8%A3%D8%AE%D8%B7%D8%B1-%D8%A7%D9%84%D8%A3%D8%AD%D8%AF",
+      "publishedAt": "2026-12-18T19:19:00.000Z"
+    },
     {
       "lang": "ar",
       "source": "BBC عربي",
       "title": "حزب الله يتوعّد بتصعيد احتجاجاته في لبنان، ومجلس الأمن يعتمد قراراً ينظّم انسحاب اليونيفيل",
       "summary": "حزب الله يلوّح بمزيد من التصعيد ويدعو إلى تجمع حاشد في بيروت، وسط تفاقم أزمة النفايات وتمسك الحكومة اللبنانية بقراراتها، بالتزامن مع تحرك فرنسي بشأن…",
       "url": "https://www.bbc.com/arabic/articles/cm1dvvwdvqgpo",
-      "publishedAt": "2026-12-18T18:01:50.000Z"
-    },
-    {
-      "lang": "ar",
-      "source": "النهار",
-      "title": "بالـ\"بومب أكشن\"... أطلق النار على عناصر الدرك خلال مداهمة منزله في بيروت",
-      "summary": "أطلق رجل النار من سلاح من نوع بومب أكشن باتجاه عناصر من قوى الأمن الداخلي اللبناني، خلال مداهمة منزله في محلّة السان سيمون في الجناح في بيروت، على…",
-      "url": "https://www.annahar.com/lebanon/376512/%D8%A8%D8%A7%D9%84%D9%80%D8%A8%D9%88%D9%85%D8%A8-%D8%A3%D9%83%D8%B4%D9%86-%D8%A3%D8%B7%D9%84%D9%82-%D8%A7%D9%84%D9%86%D8%A7%D8%B1-%D8%B9%D9%84%D9%89-%D8%B9%D9%86%D8%A7%D8%B5%D8%B1-%D8%A7%D9%84%D8%AF%D8%B1%D9%83-%D8%AE%D9%84%D8%A7%D9%84-%D9%85%D8%AF%D8%A7%D9%87%D9%85%D8%A9-%D9%85%D9%86%D8%B2%D9%84%D9%87-%D9%81%D9%8A-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA",
-      "publishedAt": "2026-12-18T17:59:00.000Z"
-    },
-    {
-      "lang": "ar",
-      "source": "النهار",
-      "title": "لبنان يدخل مرحلة ما بعد \"اليونيفيل\"... سلام لحضور دولي فاعل وإنهاء الاحتلال",
-      "summary": "بأكثرية 13 صوتاً وامتناع دولتين عن التصويت، أقرّ مجلس الأمن الدولي، مساء الجمعة، القرار الفرنسي المنظّم لانسحاب قوة الأمم المتحدة الموقتة في لبنان…",
-      "url": "https://www.annahar.com/lebanon/376494/%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%B1%D8%A7%D8%B1-%D9%81%D8%B1%D9%86%D8%B3%D9%8A-%D8%A8%D8%A7%D9%84%D9%84%D9%88%D9%86-%D8%A7%D9%84%D8%A3%D8%B2%D8%B1%D9%82-%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%A9-%D9%85%D8%A7-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D9%8A%D9%88%D9%86%D9%8A%D9%81%D9%8A%D9%84-%D9%85%D9%87%D9%85%D8%A7%D8%AA-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84%D9%8A%D8%A9-%D9%88%D8%AD%D8%B3%D9%85-%D8%A7%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D9%81%D9%8A-%D8%B0%D8%A7%D8%B1",
-      "publishedAt": "2026-12-18T17:20:00.000Z"
-    },
-    {
-      "lang": "ar",
-      "source": "النهار",
-      "title": "إطلاق نار على مبنى في السعديات... البلدية تمنع التجمّعات والمواكب الحزبية",
-      "summary": "شهدت بلدة السعديات في إقليم الخروب توتّراً إثر إطلاق نار على أحد المباني، فيما أعلن رئيس البلدية خالد الأسعد منع التجمّعات والمسيرات والمواكب ذات…",
-      "url": "https://www.annahar.com/lebanon/376488/%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D9%86%D8%A7%D8%B1-%D8%B9%D9%84%D9%89-%D9%85%D8%A8%D9%86%D9%89-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D8%AF%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D9%84%D8%AF%D9%8A%D8%A9-%D8%AA%D9%85%D9%86%D8%B9-%D8%A7%D9%84%D8%AA%D8%AC%D9%85%D8%B9%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%83%D8%A8-%D8%A7%D9%84%D8%AD%D8%B2%D8%A8%D9%8A%D8%A9",
-      "publishedAt": "2026-12-18T16:36:00.000Z"
-    },
-    {
-      "lang": "ar",
-      "source": "النهار",
-      "title": "لبنان بعد \"اليونيفيل\": هل ينجح في تثبيت سيادته أم يخسر مظلته الدولية؟",
-      "summary": "لبنان بعد اليونيفيل: ليست المعادلة ربح وخسارة فحسب، لكنها في ميزان اللعبة السياسية، تحمل معها الكثير من الارتدادات على الجنوب ولبنان عموماً.من الفراغ…",
-      "url": "https://www.annahar.com/lebanon/376416/%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D9%8A%D9%88%D9%86%D9%8A%D9%81%D9%8A%D9%84-%D9%87%D9%84-%D9%8A%D9%86%D8%AC%D8%AD-%D9%81%D9%8A-%D8%AA%D8%AB%D8%A8%D9%8A%D8%AA-%D8%B3%D9%8A%D8%A7%D8%AF%D8%AA%D9%87-%D8%A3%D9%85-%D9%8A%D8%AE%D8%B3%D8%B1-%D9%85%D8%B8%D9%84%D8%AA%D9%87-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9",
-      "publishedAt": "2026-12-18T16:13:00.000Z"
+      "publishedAt": "2026-12-18T18:45:10.000Z"
     },
     {
       "lang": "ar",
       "source": "الجزيرة",
-      "title": "عاجل | مجلس الأمن الدولي يعتمد قرارا ينظم انسحاب اليونيفيل من لبنان بأكثرية 13 دولة وامتناع روسيا والصين",
-      "summary": "التفاصيل بعد قليل..",
-      "url": "https://www.aljazeera.net/news/2026/12/18/%d8%b9%d8%a7%d8%ac%d9%84-%d9%85%d8%ac%d9%84%d8%b3-%d8%a7%d9%84%d8%a3%d9%85%d9%86-%d8%a7%d9%84%d8%af%d9%88%d9%84%d9%8a-%d9%8a%d8%b9%d8%aa%d9%85%d8%af-%d9%82%d8%b1%d8%a7%d8%b1%d8%a7-2",
-      "publishedAt": "2026-12-18T14:18:24.000Z"
+      "title": "\"نقاش الساعة\" يبحث انعكاسات سحب اليونيفيل من لبنان ونزع السلاح بالعراق",
+      "summary": "ناقشت حلقة 18 ديسمبر/كانون الأول من \"نقاش الساعة\" انعكاسات قرار مجلس الأمن الدولي بسحب قوات اليونيفيل من لبنان تدريجيا مع انتهاء فترة عملها في 31 من…",
+      "url": "https://www.aljazeera.net/video/niqash-alsaaea/2026/12/18/%d9%86%d9%82%d8%a7%d8%b4-%d8%a7%d9%84%d8%b3%d8%a7%d8%b9%d8%a9-%d9%8a%d8%a8%d8%ad%d8%ab-%d8%a7%d9%86%d8%b9%d9%83%d8%a7%d8%b3%d8%a7%d8%aa-%d8%b3%d8%ad%d8%a8",
+      "publishedAt": "2026-12-18T17:51:30.000Z"
     },
     {
-      "lang": "ar",
-      "source": "الجزيرة",
-      "title": "عون يدعو إلى قوة دولية لمساندة الجيش اللبناني بعد انسحاب \"اليونيفيل\"",
-      "summary": "دعا الرئيس اللبناني جوزيف عون إلى إنشاء قوة متعددة الجنسيات لمساعدة الجيش اللبناني على الانتشار جنوبا بعد انسحاب قوات قوة الأمم المتحدة المؤقتة في…",
-      "url": "https://www.aljazeera.net/news/2026/12/18/%d8%b9%d9%88%d9%86-%d9%8a%d8%af%d8%b9%d9%88-%d8%a5%d9%84%d9%89-%d9%82%d9%88%d8%a9-%d8%af%d9%88%d9%84%d9%8a%d8%a9-%d9%84%d9%85%d8%b3%d8%a7%d9%86%d8%af%d8%a9-%d8%a7%d9%84%d8%ac%d9%8a%d8%b4",
-      "publishedAt": "2026-12-18T11:49:22.000Z"
+      "lang": "en",
+      "source": "Al Jazeera",
+      "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
+      "summary": "PM says deal will help avert a security vacuum, but rues lack of permanent ceasefire agreement from Israel.",
+      "url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal",
+      "publishedAt": "2026-12-18T20:06:01.000Z"
+    },
+    {
+      "lang": "en",
+      "source": "BBC News",
+      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+      "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some…",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o",
+      "publishedAt": "2026-12-18T19:57:35.000Z"
     },
     {
       "lang": "en",
@@ -64,14 +80,6 @@
       "summary": "Political tensions between Hezbollah and the Lebanese government have triggered a garbage crisis in Beirut.",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/garbage-piles-up-in-beirut-amid-hezbollah-protests",
       "publishedAt": "2026-12-18T14:22:23.000Z"
-    },
-    {
-      "lang": "en",
-      "source": "Al Jazeera",
-      "title": "UN votes on terms of peacekeepers’ exit. What that means for Lebanon",
-      "summary": "Beirut wants UNIFIL to stay to monitor hostilities and support aid delivery in Israel-occupied southern Lebanon.",
-      "url": "https://www.aljazeera.com/news/2026/12/18/un-votes-on-terms-of-peacekeepers-exit-what-that-means-for-lebanon",
-      "publishedAt": "2026-12-18T12:07:17.000Z"
     }
   ]
 }
