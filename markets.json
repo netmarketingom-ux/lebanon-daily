@@ -1,8 +1,8 @@
 {
   "metals": {
-    "updatedAt": "2026-12-29T17:58:50.757Z",
-    "gold": 3549.34,
-    "silver": 41.218,
+    "updatedAt": "2026-12-29T23:34:51.564Z",
+    "gold": 3542.96,
+    "silver": 41.158,
     "history": [
       {
         "date": "2026-12-23",
@@ -36,14 +36,14 @@
       },
       {
         "date": "2026-12-29",
-        "gold": 3549.34,
-        "silver": 41.218
+        "gold": 3542.96,
+        "silver": 41.158
       }
     ]
   },
   "forex": {
     "source": "exchangerate-api",
-    "updatedAt": "2026-12-29T17:58:51.204Z",
+    "updatedAt": "2026-12-29T23:34:51.966Z",
     "date": "2026-12-29",
     "main": [
       "EUR",
